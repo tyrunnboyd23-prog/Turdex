@@ -1,66 +1,114 @@
-# Turdex
-A desktop environment in your terminal. Run the script it will make the files and it will make it just run it and tadaa
+▌TurDex
 
-"TurDex"
+Your terminal. Reimagined.
 
-A tiny terminal desktop. A whole lot of possibilities.
+A lightweight, desktop-inspired terminal environment for Linux.
+
+TurDex transforms your terminal into an interactive desktop with windows, workspaces, built-in applications and customization.
 
 <p align="center">
-  <strong>Terminal-powered desktop environment for Termux and Linux.</strong>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Platform-Termux%20%7C%20Linux-ff7900?style=flat-square" />
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Experimental-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/PLATFORM-LINUX-ff7900?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILT_WITH-PYTHON-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-orange?style=for-the-badge" />
 </p>---
 
-What is TurDex?
+Preview
 
-TurDex is a desktop-inspired TUI built with Python and Textual.
+┌──────────────────────────────────────────────────────────┐
+│  TurDex     CPU 12%    RAM 54%       1   2   3   4       │
+├──────────────┬──────────────────────────────┬────────────┤
+│ START        │                              │ RUNNING    │
+│              │       TERMINAL               │            │
+│ Applications │  $ Welcome to TurDex         │ Terminal   │
+│              │                              │ Settings   │
+│  Terminal    │  $                            │ Dextch     │
+│  Dextch      │                              │            │
+│  Pong        │                              │            │
+│  Settings    │                              │            │
+│  Tutorial    │                              │            │
+├──────────────┴──────────────────────────────┴────────────┤
+│  START       TERM       DEXTCH       PONG       EXIT      │
+└──────────────────────────────────────────────────────────┘
 
-It brings desktop-style windows, applications, workspaces and settings into your terminal.
-
-No graphical desktop required. Just your terminal, with a desktop twist.
+Illustrative concept, not an actual screenshot.
 
 Features
 
-- Window manager - Open, close, minimize and maximize windows.
-- Multiple workspaces - Switch between workspaces 1, 2, 3 and 4.
-- Hyprland-inspired mode - A tiled window layout.
-- Custom applications - Add your own Python apps.
-- Terminal - Run actual terminal commands.
-- System information - View system stats.
-- Themes - Customize the appearance.
-- Compact mode - A thinner desktop layout.
-- Mouse support - Interact with windows.
-- Settings - Customize your TurDex experience.
+Feature| Description
+Window manager| Open, move, resize, minimize and maximize windows
+Workspaces| Four separate numbered workspaces
+Hypr mode| Tiled desktop layout
+Custom apps| Load your own Python applications
+Terminal| Execute real shell commands
+System monitor| View CPU, RAM and system information
+Themes| Customize TurDex's appearance
+Compact mode| Thinner desktop layout
+Mouse support| Interact with windows
+Settings| Configure your environment
 
 Installation
 
-Termux
-
-Run this command:
+One-command installer
 
 curl -fsSL https://raw.githubusercontent.com/tyrunnboyd23-prog/Turdex/master/install.sh | bash
 
-Linux
+Requirements
 
-curl -fsSL https://raw.githubusercontent.com/tyrunnboyd23-prog/Turdex/master/install.sh | bash
+- Linux
+- Python 3
+- Git
+- pip
+- Python venv support
 
-Then launch:
+Textual is installed automatically by the installer.
 
-turdex
+Required packages
+
+Debian / Ubuntu / Linux Mint
+
+sudo apt update
+sudo apt install python3 python3-pip python3-venv git
+
+Arch Linux / CachyOS
+
+sudo pacman -S python python-pip git
+
+Fedora
+
+sudo dnf install python3 python3-pip git
+
+openSUSE
+
+sudo zypper install python3 python3-pip git
+
+Launch
+
+Run:
+
+python ~/turdex.py
+
+Why isn't there a "turdex" command?
+
+We couldn't afford making it a command.
 
 Custom applications
 
 TurDex supports custom Python applications.
 
-Put your ".py" files inside:
+Place your ".py" files inside:
 
 ~/TurDexApps/
 
-They will appear in the TurDex application list.
+Example:
 
-Keyboard shortcuts
+TurDexApps/
+├── calculator.py
+├── notes.py
+└── my_app.py
+
+Your applications will appear in the TurDex app list.
+
+Keyboard controls
 
 Shortcut| Action
 "Ctrl + Q"| Quit TurDex
@@ -77,34 +125,41 @@ Turdex/
 ├── README.md
 └── assets/
 
-Requirements
-
-- Python 3
-- Textual
-- Termux or Linux
-- Git
-
-Screenshots
-
-Screenshots coming soon.
-
 Roadmap
 
 - [ ] More built-in applications
-- [ ] More themes
 - [ ] Improved window management
 - [ ] More workspace features
-- [ ] Custom theme support (".tdex")
+- [ ] Custom ".tdex" themes
 - [ ] More desktop customization
+- [ ] Additional layouts
+- [ ] Better installer and update system
 
-Credits
+Bug reports
+
+Found something broken?
+
+Open a GitHub Issue and include:
+
+- What happened
+- What you expected
+- Your Linux distribution
+- Any error messages
+
+Author
 
 Created by "@tyrunnboyd23-prog" (https://github.com/tyrunnboyd23-prog).
 
+Repository: "github.com/tyrunnboyd23-prog/Turdex" (https://github.com/tyrunnboyd23-prog/Turdex)
+
 ---
 
-<p align="center">
-  <strong>TurDex</strong><br/>
-  <code>~ :]></code><br/>
-  Made for the terminal.
+<p align="center">TurDex
+
+"~ :]>"
+
+A desktop in your terminal.
+
+Made with Python, Textual and questionable funding.
+
 </p>
