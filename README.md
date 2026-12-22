@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/Screenshot_20261222-104727.png" alt="TurDex screenshot" />
+</p>
+
 ▌TurDex
 
 Your terminal. Reimagined.
