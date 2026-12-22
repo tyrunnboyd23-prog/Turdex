@@ -14,30 +14,15 @@ TurDex transforms your terminal into an interactive desktop with windows, worksp
 
 Preview
 
-┌──────────────────────────────────────────────────────────┐
-│  TurDex     CPU 12%    RAM 54%       1   2   3   4       │
-├──────────────┬──────────────────────────────┬────────────┤
-│ START        │                              │ RUNNING    │
-│              │       TERMINAL               │            │
-│ Applications │  $ Welcome to TurDex         │ Terminal   │
-│              │                              │ Settings   │
-│  Terminal    │  $                            │ Dextch     │
-│  Dextch      │                              │            │
-│  Pong        │                              │            │
-│  Settings    │                              │            │
-│  Tutorial    │                              │            │
-├──────────────┴──────────────────────────────┴────────────┤
-│  START       TERM       DEXTCH       PONG       EXIT      │
-└──────────────────────────────────────────────────────────┘
+no.
 
-Illustrative concept, not an actual screenshot.
 
 Features
 
 Feature| Description
 Window manager| Open, move, resize, minimize and maximize windows
 Workspaces| Four separate numbered workspaces
-Hypr mode| Tiled desktop layout
+Hypr mode| Tiled desktop layout | it sucks
 Custom apps| Load your own Python applications
 Terminal| Execute real shell commands
 System monitor| View CPU, RAM and system information
